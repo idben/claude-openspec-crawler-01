@@ -1,0 +1,524 @@
+[
+  {
+    "name": "壽司郎人氣套餐(圖為3人份)",
+    "price": "510元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/ee348d93-d499-4ce9-b5bd-207eb8d3f336.png",
+    "localImagePath": "images/ee348d93-d499-4ce9-b5bd-207eb8d3f336.png"
+  },
+  {
+    "name": "壽司郎8貫套餐(圖為3人份)",
+    "price": "465元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/8ecffbae-f78c-4e61-952b-88eb187bd276.png",
+    "localImagePath": "images/8ecffbae-f78c-4e61-952b-88eb187bd276.png"
+  },
+  {
+    "name": "壽司郎10貫套餐(圖為2人份)",
+    "price": "400元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/7ce4494a-7953-42c3-98c7-54f9925a7243.png",
+    "localImagePath": "images/7ce4494a-7953-42c3-98c7-54f9925a7243.png"
+  },
+  {
+    "name": "壽司郎12貫套餐(圖為2人份)",
+    "price": "570元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/d4a89806-64e7-4e89-8893-f7b4aba31216.png",
+    "localImagePath": "images/d4a89806-64e7-4e89-8893-f7b4aba31216.png"
+  },
+  {
+    "name": "壽司郎鮭魚套餐(圖為3人份)",
+    "price": "600元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/76a60601-6bdf-4457-ae7c-0843d1775514.png",
+    "localImagePath": "images/76a60601-6bdf-4457-ae7c-0843d1775514.png"
+  },
+  {
+    "name": "鮪魚",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/1b36ae26-9259-407a-a92e-3e79211779af.png",
+    "localImagePath": "images/1b36ae26-9259-407a-a92e-3e79211779af.png"
+  },
+  {
+    "name": "醃漬鮪魚",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/acf53ebc-26cc-469c-b18d-97a15a115bb5.png",
+    "localImagePath": "images/acf53ebc-26cc-469c-b18d-97a15a115bb5.png"
+  },
+  {
+    "name": "鮭魚",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/e96d5f3c-97ed-4481-8df7-9845e72d440c.png",
+    "localImagePath": "images/e96d5f3c-97ed-4481-8df7-9845e72d440c.png"
+  },
+  {
+    "name": "鮭魚腹",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/be6b83f9-24a5-4033-9350-d343f07ddf72.png",
+    "localImagePath": "images/be6b83f9-24a5-4033-9350-d343f07ddf72.png"
+  },
+  {
+    "name": "炙烤鮭魚肚",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/4d0aec6a-9954-4f8b-b17b-0ece6efc76c7.png",
+    "localImagePath": "images/4d0aec6a-9954-4f8b-b17b-0ece6efc76c7.png"
+  },
+  {
+    "name": "蘿蔔泥炙烤鮭魚肚",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/73df4b2a-440f-4072-a566-aab937e1b040.png",
+    "localImagePath": "images/73df4b2a-440f-4072-a566-aab937e1b040.png"
+  },
+  {
+    "name": "炙燒起司鮭魚",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/63dc1075-ffbf-4b77-b6f9-8e9b0da6a40a.png",
+    "localImagePath": "images/63dc1075-ffbf-4b77-b6f9-8e9b0da6a40a.png"
+  },
+  {
+    "name": "炙燒明太子鮭魚",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/790b590b-4d91-4830-9db9-ec5d7dfa3148.png",
+    "localImagePath": "images/790b590b-4d91-4830-9db9-ec5d7dfa3148.png"
+  },
+  {
+    "name": "竹筴魚",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/ad43c20f-e706-494c-8b41-0d5a8566413c.png",
+    "localImagePath": "images/ad43c20f-e706-494c-8b41-0d5a8566413c.png"
+  },
+  {
+    "name": "鹽醋漬鯖魚",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/ff91c757-1c42-428e-aa39-777bbba3d31b.png",
+    "localImagePath": "images/ff91c757-1c42-428e-aa39-777bbba3d31b.png"
+  },
+  {
+    "name": "炙烤鯖魚",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/e3056a99-6057-4b45-a0ba-7458002a1fc1.png",
+    "localImagePath": "images/e3056a99-6057-4b45-a0ba-7458002a1fc1.png"
+  },
+  {
+    "name": "鰈魚鰭緣2貫",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/534058af-d263-4e9d-85a7-ec12330bf674.png",
+    "localImagePath": "images/534058af-d263-4e9d-85a7-ec12330bf674.png"
+  },
+  {
+    "name": "醬烤鰈魚鰭緣",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/2bed548b-b84f-450b-873f-768106406d4d.png",
+    "localImagePath": "images/2bed548b-b84f-450b-873f-768106406d4d.png"
+  },
+  {
+    "name": "赤蝦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/9f6a92fc-4a34-4517-b078-5f02e1e537fa.png",
+    "localImagePath": "images/9f6a92fc-4a34-4517-b078-5f02e1e537fa.png"
+  },
+  {
+    "name": "炙燒赤蝦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/52317432-dbc0-48d0-8a3e-f793eb8bbf95.png",
+    "localImagePath": "images/52317432-dbc0-48d0-8a3e-f793eb8bbf95.png"
+  },
+  {
+    "name": "鮮蝦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/3753fcba-f469-4e2e-8cae-da8e4f6db6b2.png",
+    "localImagePath": "images/3753fcba-f469-4e2e-8cae-da8e4f6db6b2.png"
+  },
+  {
+    "name": "酪梨鮮蝦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/429e96e2-4e05-4df6-8255-950b0e91d1b8.png",
+    "localImagePath": "images/429e96e2-4e05-4df6-8255-950b0e91d1b8.png"
+  },
+  {
+    "name": "生鮮蝦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/1ad5795d-338c-490a-ba77-eb6457ddcb45.png",
+    "localImagePath": "images/1ad5795d-338c-490a-ba77-eb6457ddcb45.png"
+  },
+  {
+    "name": "甜蝦",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/01cdf0d5-6f6e-4d11-a666-1fcd94ceecac.png",
+    "localImagePath": "images/01cdf0d5-6f6e-4d11-a666-1fcd94ceecac.png"
+  },
+  {
+    "name": "炙燒起司鮮蝦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/f0d7af90-ed85-49ca-a8a0-97f3d5701620.png",
+    "localImagePath": "images/f0d7af90-ed85-49ca-a8a0-97f3d5701620.png"
+  },
+  {
+    "name": "炙燒明太子鮮蝦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/644be82d-792d-4f5c-a6b7-b31c1ad1f2b3.png",
+    "localImagePath": "images/644be82d-792d-4f5c-a6b7-b31c1ad1f2b3.png"
+  },
+  {
+    "name": "極上蟹味棒",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/dc69da0c-07e5-4902-b3ee-ea5a29dddfcf.png",
+    "localImagePath": "images/dc69da0c-07e5-4902-b3ee-ea5a29dddfcf.png"
+  },
+  {
+    "name": "蟹味棒天婦羅",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/3862a370-758e-4f1c-b079-8eefd161e428.png",
+    "localImagePath": "images/3862a370-758e-4f1c-b079-8eefd161e428.png"
+  },
+  {
+    "name": "北寄貝",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/7077280d-9e80-48cf-808f-4184ab2ea727.png",
+    "localImagePath": "images/7077280d-9e80-48cf-808f-4184ab2ea727.png"
+  },
+  {
+    "name": "花枝",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/89d7d36e-ef62-47e1-946f-1354062f37f6.png",
+    "localImagePath": "images/89d7d36e-ef62-47e1-946f-1354062f37f6.png"
+  },
+  {
+    "name": "蒜香花枝天婦羅",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/15a471c7-601c-4432-a053-77888daef35b.png",
+    "localImagePath": "images/15a471c7-601c-4432-a053-77888daef35b.png"
+  },
+  {
+    "name": "烏賊",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/c860a397-347c-4d07-a0f6-fa482cdcf8bf.png",
+    "localImagePath": "images/c860a397-347c-4d07-a0f6-fa482cdcf8bf.png"
+  },
+  {
+    "name": "星鰻",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/bae2abdd-0cf3-40f2-9648-72abd654ef62.png",
+    "localImagePath": "images/bae2abdd-0cf3-40f2-9648-72abd654ef62.png"
+  },
+  {
+    "name": "檸檬鹽味豬五花",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/ca91ad0a-e561-4518-bf91-99f2db5bc3c0.png",
+    "localImagePath": "images/ca91ad0a-e561-4518-bf91-99f2db5bc3c0.png"
+  },
+  {
+    "name": "甜醬烤牛肉",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/5b3cb0b9-b7be-4278-9934-4de7829f871c.png",
+    "localImagePath": "images/5b3cb0b9-b7be-4278-9934-4de7829f871c.png"
+  },
+  {
+    "name": "鹽味牛五花",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/2fea507f-22b8-4b32-9ff6-cde19292512d.png",
+    "localImagePath": "images/2fea507f-22b8-4b32-9ff6-cde19292512d.png"
+  },
+  {
+    "name": "玉子",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/e064b24d-4ddb-4c21-bad3-e952247a9c1c.png",
+    "localImagePath": "images/e064b24d-4ddb-4c21-bad3-e952247a9c1c.png"
+  },
+  {
+    "name": "和風炸茄子",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/d7b86579-797d-455b-bd06-331111f05ad8.png",
+    "localImagePath": "images/d7b86579-797d-455b-bd06-331111f05ad8.png"
+  },
+  {
+    "name": "辣肉味噌茄子",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/ce7794a6-dd33-4424-86d4-a117f740cafa.png",
+    "localImagePath": "images/ce7794a6-dd33-4424-86d4-a117f740cafa.png"
+  },
+  {
+    "name": "醬烤黑鮪魚中腹",
+    "price": "70元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/524f836a-c933-4e38-a33c-1546b81ec6d2.png",
+    "localImagePath": "images/524f836a-c933-4e38-a33c-1546b81ec6d2.png"
+  },
+  {
+    "name": "生鮭魚",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/31dd48fa-6092-442f-ad13-dc36432930e6.png",
+    "localImagePath": "images/31dd48fa-6092-442f-ad13-dc36432930e6.png"
+  },
+  {
+    "name": "炙烤鹽味生鮭",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/a83a86a7-f537-4fef-b949-dbe1073f2c77.png",
+    "localImagePath": "images/a83a86a7-f537-4fef-b949-dbe1073f2c77.png"
+  },
+  {
+    "name": "鮮蝦雙拼",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/3695f0ea-00a0-481c-b11a-92ef74850532.png",
+    "localImagePath": "images/3695f0ea-00a0-481c-b11a-92ef74850532.png"
+  },
+  {
+    "name": "鮮蝦天婦羅",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/b3e5045b-3ef9-44a6-bd07-96d4bf3eb6b2.png",
+    "localImagePath": "images/b3e5045b-3ef9-44a6-bd07-96d4bf3eb6b2.png"
+  },
+  {
+    "name": "日本產貝柱",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/1a4bd396-5eaa-457c-9a28-bc95921dda8a.png",
+    "localImagePath": "images/1a4bd396-5eaa-457c-9a28-bc95921dda8a.png"
+  },
+  {
+    "name": "醬烤日本產貝柱",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/aafd94b9-43c9-4f64-85a8-1f24ea7985eb.png",
+    "localImagePath": "images/aafd94b9-43c9-4f64-85a8-1f24ea7985eb.png"
+  },
+  {
+    "name": "極上鰻魚",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/379d8281-d9b3-4ca8-ba4d-2af5d0f90b50.png",
+    "localImagePath": "images/379d8281-d9b3-4ca8-ba4d-2af5d0f90b50.png"
+  },
+  {
+    "name": "炙燒上等星鰻",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/57059893-306d-4dd5-9eff-dc8f6a34e6a5.png",
+    "localImagePath": "images/57059893-306d-4dd5-9eff-dc8f6a34e6a5.png"
+  },
+  {
+    "name": "黑鮪魚大腹",
+    "price": "100元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/66b828ac-d05e-4de8-a272-1a73afeb7dec.png",
+    "localImagePath": "images/66b828ac-d05e-4de8-a272-1a73afeb7dec.png"
+  },
+  {
+    "name": "醬烤黑鮪魚大腹",
+    "price": "100元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/7cba9931-e41a-497d-ad38-c95e237607b3.png",
+    "localImagePath": "images/7cba9931-e41a-497d-ad38-c95e237607b3.png"
+  },
+  {
+    "name": "鮮蝦3貫",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/44412a4c-bd65-4adb-a91f-74208dc0555e.png",
+    "localImagePath": "images/44412a4c-bd65-4adb-a91f-74208dc0555e.png"
+  },
+  {
+    "name": "蔥花鮪魚軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/f3afc4d9-7661-4d0d-af16-4777c4d8aa4e.png",
+    "localImagePath": "images/f3afc4d9-7661-4d0d-af16-4777c4d8aa4e.png"
+  },
+  {
+    "name": "鮪魚沙拉軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/114e4694-7da5-4ac4-a2a1-7fc156f2bf11.png",
+    "localImagePath": "images/114e4694-7da5-4ac4-a2a1-7fc156f2bf11.png"
+  },
+  {
+    "name": "鮭魚卵軍艦",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/1410f507-1db6-4312-8031-e54d46843e2e.png",
+    "localImagePath": "images/1410f507-1db6-4312-8031-e54d46843e2e.png"
+  },
+  {
+    "name": "蟹膏軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/98195c72-6a74-4c87-b827-7d7d743e2a0c.png",
+    "localImagePath": "images/98195c72-6a74-4c87-b827-7d7d743e2a0c.png"
+  },
+  {
+    "name": "蟹肉蟹膏軍艦",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/e787002a-2f8d-4260-afa3-29f98123862d.png",
+    "localImagePath": "images/e787002a-2f8d-4260-afa3-29f98123862d.png"
+  },
+  {
+    "name": "鯡魚卵軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/6ed94b8a-1673-4000-865d-c1520fa1fe33.png",
+    "localImagePath": "images/6ed94b8a-1673-4000-865d-c1520fa1fe33.png"
+  },
+  {
+    "name": "鱈魚子軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/efcabc35-6f0a-4ca2-a33d-fa7812d3256c.png",
+    "localImagePath": "images/efcabc35-6f0a-4ca2-a33d-fa7812d3256c.png"
+  },
+  {
+    "name": "鱈魚子沙拉軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/4c57058a-4de0-457c-bfb2-8382f0053b18.png",
+    "localImagePath": "images/4c57058a-4de0-457c-bfb2-8382f0053b18.png"
+  },
+  {
+    "name": "納豆軍艦",
+    "price": "30元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/bd1f4f62-e479-4988-bc22-fcc543c68043.png",
+    "localImagePath": "images/bd1f4f62-e479-4988-bc22-fcc543c68043.png"
+  },
+  {
+    "name": "鐵火卷",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/92224bfd-f648-478d-a76b-91c8d45a2c51.png",
+    "localImagePath": "images/92224bfd-f648-478d-a76b-91c8d45a2c51.png"
+  },
+  {
+    "name": "鮪魚泥細卷",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/e87ae9a0-4051-4c3d-81fe-5f8c63de56f1.png",
+    "localImagePath": "images/e87ae9a0-4051-4c3d-81fe-5f8c63de56f1.png"
+  },
+  {
+    "name": "炸蝦酪梨卷",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/a3efd93d-fd90-4ffa-b5df-e7a859434349.png",
+    "localImagePath": "images/a3efd93d-fd90-4ffa-b5df-e7a859434349.png"
+  },
+  {
+    "name": "納豆細卷",
+    "price": "30元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/181ef537-db00-41f5-830e-d9c591835552.png",
+    "localImagePath": "images/181ef537-db00-41f5-830e-d9c591835552.png"
+  },
+  {
+    "name": "蔥花納豆細卷",
+    "price": "30元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/9e55adbd-47fb-4775-b164-148eb67f2e78.png",
+    "localImagePath": "images/9e55adbd-47fb-4775-b164-148eb67f2e78.png"
+  },
+  {
+    "name": "小黃瓜卷",
+    "price": "30元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/a18bd6b2-2ccd-4ac6-8205-f76b0b144de0.png",
+    "localImagePath": "images/a18bd6b2-2ccd-4ac6-8205-f76b0b144de0.png"
+  },
+  {
+    "name": "壽司郎海鮮蓋飯",
+    "price": "160元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/567ba7a7-74c7-42db-b895-cce486f25795.png",
+    "localImagePath": "images/567ba7a7-74c7-42db-b895-cce486f25795.png"
+  },
+  {
+    "name": "爆量鮪魚蓋飯",
+    "price": "240元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/980b76b0-af07-409e-838e-13caf81027e9.png",
+    "localImagePath": "images/980b76b0-af07-409e-838e-13caf81027e9.png"
+  },
+  {
+    "name": "叉燒豚骨拉麵",
+    "price": "135元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/fcd65ece-8595-40fb-a68f-7b76df1a9872.png",
+    "localImagePath": "images/fcd65ece-8595-40fb-a68f-7b76df1a9872.png"
+  },
+  {
+    "name": "豆皮烏龍麵",
+    "price": "110元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/12437662-0be5-4d18-a97e-3bdbcb75bbca.png",
+    "localImagePath": "images/12437662-0be5-4d18-a97e-3bdbcb75bbca.png"
+  },
+  {
+    "name": "炸蝦烏龍麵",
+    "price": "110元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/166eba74-70d7-4f02-b2f2-d4dc2aeaacbd.png",
+    "localImagePath": "images/166eba74-70d7-4f02-b2f2-d4dc2aeaacbd.png"
+  },
+  {
+    "name": "牛肉烏龍麵",
+    "price": "110元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/667ffdf4-bdaf-47be-ade0-32200ebeb4a9.png",
+    "localImagePath": "images/667ffdf4-bdaf-47be-ade0-32200ebeb4a9.png"
+  },
+  {
+    "name": "海苔味噌湯",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/5fa835c9-4954-47db-8bb2-6baab598bd94.png",
+    "localImagePath": "images/5fa835c9-4954-47db-8bb2-6baab598bd94.png"
+  },
+  {
+    "name": "蛤蜊味噌湯",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/eaca30a7-53f4-4086-9a27-0bab02479d37.png",
+    "localImagePath": "images/eaca30a7-53f4-4086-9a27-0bab02479d37.png"
+  },
+  {
+    "name": "毛豆",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/c7adf186-48b4-4ea8-91dd-2c4337a602f9.png",
+    "localImagePath": "images/c7adf186-48b4-4ea8-91dd-2c4337a602f9.png"
+  },
+  {
+    "name": "地瓜薯條",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/95120e40-678f-4366-8e86-edb1834831ee.png",
+    "localImagePath": "images/95120e40-678f-4366-8e86-edb1834831ee.png"
+  },
+  {
+    "name": "黃金脆薯",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/8c22a5a6-c91e-4fb3-a65b-a18cd7fc9a7d.png",
+    "localImagePath": "images/8c22a5a6-c91e-4fb3-a65b-a18cd7fc9a7d.png"
+  },
+  {
+    "name": "炸雞塊",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/78cc019b-3dbc-403e-ae86-ce18332e915a.png",
+    "localImagePath": "images/78cc019b-3dbc-403e-ae86-ce18332e915a.png"
+  },
+  {
+    "name": "天婦羅綜合拼盤",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/0adef04c-5b72-4e67-8b27-be2f13352e79.png",
+    "localImagePath": "images/0adef04c-5b72-4e67-8b27-be2f13352e79.png"
+  },
+  {
+    "name": "鮮蝦天滿滿",
+    "price": "100元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/47852999-4220-47e7-9667-021fcfa01394.png",
+    "localImagePath": "images/47852999-4220-47e7-9667-021fcfa01394.png"
+  },
+  {
+    "name": "千層蛋糕",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/5c0e2d5c-bfca-4c50-b031-f26ed6521cbb.png",
+    "localImagePath": "images/5c0e2d5c-bfca-4c50-b031-f26ed6521cbb.png"
+  },
+  {
+    "name": "可口可樂",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/550169fd-8e4c-4e7d-be1a-f985755285a3.png",
+    "localImagePath": "images/550169fd-8e4c-4e7d-be1a-f985755285a3.png"
+  },
+  {
+    "name": "雪碧",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/434e7c1a-bab0-4cd3-a7d4-1456823b9941.png",
+    "localImagePath": "images/434e7c1a-bab0-4cd3-a7d4-1456823b9941.png"
+  },
+  {
+    "name": "可爾必思水語",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/70325589-d3e4-4438-820e-f8d4d7e5a455.png",
+    "localImagePath": "images/70325589-d3e4-4438-820e-f8d4d7e5a455.png"
+  },
+  {
+    "name": "美粒果柳橙",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/307441f2-97da-4266-993e-3b1ea57dd44a.png",
+    "localImagePath": "images/307441f2-97da-4266-993e-3b1ea57dd44a.png"
+  },
+  {
+    "name": "美粒果蘋果",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/2ec15fa8-575c-4f93-99e4-a262ccd1236b.png",
+    "localImagePath": "images/2ec15fa8-575c-4f93-99e4-a262ccd1236b.png"
+  },
+  {
+    "name": "黑鮪魚中腹",
+    "price": "70元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/15c68622-a5e4-4772-9f95-39de60d2c99f.png",
+    "localImagePath": "images/15c68622-a5e4-4772-9f95-39de60d2c99f.png"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "黑糖蜜黃豆粉霜淇淋",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/d0bbb2ae-6456-4f39-8bdc-e35f073e4fa0.png",
+    "localImagePath": "images/d0bbb2ae-6456-4f39-8bdc-e35f073e4fa0.png"
+  },
+  {
+    "name": "北海道牛奶霜淇淋",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/5bda614b-af20-4e1a-a25d-4b7c65ef6fdc.png",
+    "localImagePath": "images/5bda614b-af20-4e1a-a25d-4b7c65ef6fdc.png"
+  },
+  {
+    "name": "丸久小山園焙茶霜淇淋",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/88348c4d-cd69-4740-a4cf-da2212deacbe.png",
+    "localImagePath": "images/88348c4d-cd69-4740-a4cf-da2212deacbe.png"
+  },
+  {
+    "name": "香草冰淇淋",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/8cbe5967-f491-4f94-8c52-9cf05c8bd3a5.png",
+    "localImagePath": "images/8cbe5967-f491-4f94-8c52-9cf05c8bd3a5.png"
+  },
+  {
+    "name": "醬油團子",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/a782af87-8f17-4f61-8370-13ba8943a6dc.png",
+    "localImagePath": "images/a782af87-8f17-4f61-8370-13ba8943a6dc.png"
+  },
+  {
+    "name": "千層蛋糕",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/631a7b47-4b06-4d33-8cf7-c77e2ac97a8f.png",
+    "localImagePath": "images/631a7b47-4b06-4d33-8cf7-c77e2ac97a8f.png"
+  },
+  {
+    "name": "焦糖千層蛋糕",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/c494bf8b-11d8-4d17-944b-0d2133b92c69.png",
+    "localImagePath": "images/c494bf8b-11d8-4d17-944b-0d2133b92c69.png"
+  },
+  {
+    "name": "特製脆片巧克力蛋糕",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/b7f42065-beb3-4df1-8bf7-2e2a0aeaa51f.png",
+    "localImagePath": "images/b7f42065-beb3-4df1-8bf7-2e2a0aeaa51f.png"
+  },
+  {
+    "name": "卡達拉娜",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/85ee89b8-aa4b-488f-bb29-46d4f690ce4d.png",
+    "localImagePath": "images/85ee89b8-aa4b-488f-bb29-46d4f690ce4d.png"
+  },
+  {
+    "name": "芒果雪花冰",
+    "price": "110元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/2e8535a8-5224-4c22-a31f-089204a69b35.png",
+    "localImagePath": "images/2e8535a8-5224-4c22-a31f-089204a69b35.png"
+  },
+  {
+    "name": "草莓香草聖代",
+    "price": "90元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/51378add-4963-4299-b7fa-73132aa001ec.png",
+    "localImagePath": "images/51378add-4963-4299-b7fa-73132aa001ec.png"
+  },
+  {
+    "name": "自家製奶酪",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/9074e702-9628-468d-bdc9-46b3079fa2cd.png",
+    "localImagePath": "images/9074e702-9628-468d-bdc9-46b3079fa2cd.png"
+  }
+]

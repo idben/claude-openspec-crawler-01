@@ -1,0 +1,44 @@
+[
+  {
+    "name": "豆皮壽司",
+    "price": "30元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/2006bc45-a870-4c5c-b8dc-fe494400527e.png",
+    "localImagePath": "images/2006bc45-a870-4c5c-b8dc-fe494400527e.png"
+  },
+  {
+    "name": "鐵火卷",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/d2c771db-51d4-44fb-82ee-f3b7642272fc.png",
+    "localImagePath": "images/d2c771db-51d4-44fb-82ee-f3b7642272fc.png"
+  },
+  {
+    "name": "鮪魚泥細卷",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/84dfc331-980e-4caf-98af-9f69ff09832f.png",
+    "localImagePath": "images/84dfc331-980e-4caf-98af-9f69ff09832f.png"
+  },
+  {
+    "name": "炸蝦酪梨卷",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/91f7cb76-d35e-4c7d-a22a-dbc6e02587bc.png",
+    "localImagePath": "images/91f7cb76-d35e-4c7d-a22a-dbc6e02587bc.png"
+  },
+  {
+    "name": "納豆細卷",
+    "price": "30元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/50a8021b-20cb-4e16-abc8-f39e0e8bc63f.png",
+    "localImagePath": "images/50a8021b-20cb-4e16-abc8-f39e0e8bc63f.png"
+  },
+  {
+    "name": "蔥花納豆細卷",
+    "price": "30元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/350aace9-85cf-4527-96d7-fd6e0909c663.png",
+    "localImagePath": "images/350aace9-85cf-4527-96d7-fd6e0909c663.png"
+  },
+  {
+    "name": "小黃瓜卷",
+    "price": "30元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/250fd1a1-e530-4179-bf0a-af149888880c.png",
+    "localImagePath": "images/250fd1a1-e530-4179-bf0a-af149888880c.png"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "name": "可口可樂",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/7c796bbb-3d3c-4bc4-8582-569e11fb7203.png",
+    "localImagePath": "images/7c796bbb-3d3c-4bc4-8582-569e11fb7203.png"
+  },
+  {
+    "name": "雪碧",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/68ecc7c7-4ae0-455c-ac85-c72686c76ba4.png",
+    "localImagePath": "images/68ecc7c7-4ae0-455c-ac85-c72686c76ba4.png"
+  },
+  {
+    "name": "可爾必思水語",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/768766c2-f953-4fd7-87e0-e069df665949.png",
+    "localImagePath": "images/768766c2-f953-4fd7-87e0-e069df665949.png"
+  },
+  {
+    "name": "美粒果柳橙",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/ae0bed12-a1bc-4e7e-be5f-14b87f16c025.png",
+    "localImagePath": "images/ae0bed12-a1bc-4e7e-be5f-14b87f16c025.png"
+  },
+  {
+    "name": "美粒果蘋果",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/d79e22a9-a084-4107-b12e-22c5f449499c.png",
+    "localImagePath": "images/d79e22a9-a084-4107-b12e-22c5f449499c.png"
+  },
+  {
+    "name": "紀州產南高梅梅酒",
+    "price": "90元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/58e84aef-c497-4487-9333-7fd192ee7de9.png",
+    "localImagePath": "images/58e84aef-c497-4487-9333-7fd192ee7de9.png"
+  },
+  {
+    "name": "角HIGH",
+    "price": "100元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/e41f4319-1e25-4952-86a3-dc07ab155182.png",
+    "localImagePath": "images/e41f4319-1e25-4952-86a3-dc07ab155182.png"
+  },
+  {
+    "name": "三得利頂級啤酒",
+    "price": "110元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/76d6a62b-4528-4943-8ffa-b15d5fc57c72.png",
+    "localImagePath": "images/76d6a62b-4528-4943-8ffa-b15d5fc57c72.png"
+  },
+  {
+    "name": "菊正宗粉淡麗（冷）",
+    "price": "140元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/afe1f32a-c180-40b7-a1e2-ee79cbe4b687.png",
+    "localImagePath": "images/afe1f32a-c180-40b7-a1e2-ee79cbe4b687.png"
+  }
+]

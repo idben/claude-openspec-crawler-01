@@ -1,0 +1,44 @@
+[
+  {
+    "name": "叉燒豚骨拉麵",
+    "price": "135元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/b1713b55-a72b-49f1-b3d3-8a5e1ff41390.png",
+    "localImagePath": "images/b1713b55-a72b-49f1-b3d3-8a5e1ff41390.png"
+  },
+  {
+    "name": "豆皮烏龍麵",
+    "price": "110元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/a95af92d-e009-47d9-a00c-ab38de205d91.png",
+    "localImagePath": "images/a95af92d-e009-47d9-a00c-ab38de205d91.png"
+  },
+  {
+    "name": "炸蝦烏龍麵",
+    "price": "110元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/99f59478-6df8-4aca-98dd-8c7a25cabc8b.png",
+    "localImagePath": "images/99f59478-6df8-4aca-98dd-8c7a25cabc8b.png"
+  },
+  {
+    "name": "牛肉烏龍麵",
+    "price": "110元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/89bd4e89-7cd6-4748-bc38-4cee9c38970d.png",
+    "localImagePath": "images/89bd4e89-7cd6-4748-bc38-4cee9c38970d.png"
+  },
+  {
+    "name": "博多明太子奶油拌麵",
+    "price": "135元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/e7976e99-953c-44ac-8041-217a2539ed56.png",
+    "localImagePath": "images/e7976e99-953c-44ac-8041-217a2539ed56.png"
+  },
+  {
+    "name": "海苔味噌湯",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/d187c490-54ec-47dd-9e03-4e1d8fe061b5.png",
+    "localImagePath": "images/d187c490-54ec-47dd-9e03-4e1d8fe061b5.png"
+  },
+  {
+    "name": "蛤蜊味噌湯",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/0a909764-5ec5-4f4c-84c7-e053e38e1143.png",
+    "localImagePath": "images/0a909764-5ec5-4f4c-84c7-e053e38e1143.png"
+  }
+]

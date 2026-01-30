@@ -1,0 +1,98 @@
+[
+  {
+    "name": "海膽海苔包",
+    "price": "70元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/9c2e8a1b-91a7-49ac-a92a-b1f0f78f81f6.png",
+    "localImagePath": "images/9c2e8a1b-91a7-49ac-a92a-b1f0f78f81f6.png"
+  },
+  {
+    "name": "生拌鮭魚軍艦",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/d42ed3e5-4063-4829-b826-8282b8757f67.png",
+    "localImagePath": "images/d42ed3e5-4063-4829-b826-8282b8757f67.png"
+  },
+  {
+    "name": "溏心蛋軍艦",
+    "price": "30元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/cfb16e38-9337-4f76-af2b-2c78127a9cd7.png",
+    "localImagePath": "images/cfb16e38-9337-4f76-af2b-2c78127a9cd7.png"
+  },
+  {
+    "name": "鯡魚卵軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/7c1cb73e-f2db-4d5b-813c-29395d01088f.png",
+    "localImagePath": "images/7c1cb73e-f2db-4d5b-813c-29395d01088f.png"
+  },
+  {
+    "name": "蔥花鮪魚軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/7811b55e-e692-4fbe-9ef5-5712523139a1.png",
+    "localImagePath": "images/7811b55e-e692-4fbe-9ef5-5712523139a1.png"
+  },
+  {
+    "name": "鮪魚沙拉軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/94e27873-e2cb-4a55-8a31-ecbf4747df2b.png",
+    "localImagePath": "images/94e27873-e2cb-4a55-8a31-ecbf4747df2b.png"
+  },
+  {
+    "name": "鮭魚卵軍艦",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/dac98cdb-31ad-40f8-a255-12d554305e06.png",
+    "localImagePath": "images/dac98cdb-31ad-40f8-a255-12d554305e06.png"
+  },
+  {
+    "name": "甜蝦軍艦",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/91e0ff23-01a3-47c8-ac59-18fc1cbbe56c.png",
+    "localImagePath": "images/91e0ff23-01a3-47c8-ac59-18fc1cbbe56c.png"
+  },
+  {
+    "name": "蟹膏軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/9ba0c10a-0fd9-4d82-9917-243dd1dbce9e.png",
+    "localImagePath": "images/9ba0c10a-0fd9-4d82-9917-243dd1dbce9e.png"
+  },
+  {
+    "name": "蟹肉蟹膏軍艦",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/12e21672-9dca-4b6f-913a-7e89e3e3d1ae.png",
+    "localImagePath": "images/12e21672-9dca-4b6f-913a-7e89e3e3d1ae.png"
+  },
+  {
+    "name": "鱈魚子軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/64beefa9-8309-40a2-9bdf-cf844e296e3f.png",
+    "localImagePath": "images/64beefa9-8309-40a2-9bdf-cf844e296e3f.png"
+  },
+  {
+    "name": "鱈魚子沙拉軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/fa3eb9fa-64d7-46b5-bb7b-5c386fc1113f.png",
+    "localImagePath": "images/fa3eb9fa-64d7-46b5-bb7b-5c386fc1113f.png"
+  },
+  {
+    "name": "漬鯡魚卵軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/b2ed7788-89e7-4336-8ad4-d338073741c4.png",
+    "localImagePath": "images/b2ed7788-89e7-4336-8ad4-d338073741c4.png"
+  },
+  {
+    "name": "鮟鱇魚肝軍艦",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/3fba96b4-a2e0-4fe9-baf8-abaf21f6c854.png",
+    "localImagePath": "images/3fba96b4-a2e0-4fe9-baf8-abaf21f6c854.png"
+  },
+  {
+    "name": "納豆軍艦",
+    "price": "30元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/5e42e523-5d1c-41d7-a069-1b9dc2d64f66.png",
+    "localImagePath": "images/5e42e523-5d1c-41d7-a069-1b9dc2d64f66.png"
+  },
+  {
+    "name": "玉米沙拉軍艦",
+    "price": "30元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/a6f60236-9471-4364-acaa-54ecd1965359.png",
+    "localImagePath": "images/a6f60236-9471-4364-acaa-54ecd1965359.png"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "name": "沙拉聖代",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/9d460c0a-a6d2-46e1-9640-0161d9cf6641.png",
+    "localImagePath": "images/9d460c0a-a6d2-46e1-9640-0161d9cf6641.png"
+  },
+  {
+    "name": "茶碗蒸",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/fc80165d-b4e9-4dfd-8594-6b5c44180b23.png",
+    "localImagePath": "images/fc80165d-b4e9-4dfd-8594-6b5c44180b23.png"
+  },
+  {
+    "name": "毛豆",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/6b340736-7c4c-4f67-9d33-1ac2ad9d42f1.png",
+    "localImagePath": "images/6b340736-7c4c-4f67-9d33-1ac2ad9d42f1.png"
+  },
+  {
+    "name": "地瓜薯條",
+    "price": "40元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/40eab363-bdec-42e3-b849-5cd994f636c2.png",
+    "localImagePath": "images/40eab363-bdec-42e3-b849-5cd994f636c2.png"
+  },
+  {
+    "name": "黃金脆薯",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/538d2904-71c9-4fb8-b3cd-28f08ad26fb2.png",
+    "localImagePath": "images/538d2904-71c9-4fb8-b3cd-28f08ad26fb2.png"
+  },
+  {
+    "name": "酥炸莫札瑞拉起司條",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/596061b7-0c3a-469a-ad97-771089025431.png",
+    "localImagePath": "images/596061b7-0c3a-469a-ad97-771089025431.png"
+  },
+  {
+    "name": "炸雞塊",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/6484e92f-6018-4ee9-9283-23df953beb1c.png",
+    "localImagePath": "images/6484e92f-6018-4ee9-9283-23df953beb1c.png"
+  },
+  {
+    "name": "天婦羅綜合拼盤",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/d5bc9e54-6119-465e-8c00-68a4eec3cb25.png",
+    "localImagePath": "images/d5bc9e54-6119-465e-8c00-68a4eec3cb25.png"
+  },
+  {
+    "name": "鮮蝦天滿滿",
+    "price": "100元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/aaeea9b4-50e3-4124-b1af-76ed9281bcfd.png",
+    "localImagePath": "images/aaeea9b4-50e3-4124-b1af-76ed9281bcfd.png"
+  },
+  {
+    "name": "刺身2種",
+    "price": "120元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/65c3e1e9-f5f6-4f37-9b5f-79cab24e5e18.png",
+    "localImagePath": "images/65c3e1e9-f5f6-4f37-9b5f-79cab24e5e18.png"
+  },
+  {
+    "name": "鮭魚刺身",
+    "price": "120元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/11d76172-e657-4399-a6fd-8c09f1356956.png",
+    "localImagePath": "images/11d76172-e657-4399-a6fd-8c09f1356956.png"
+  }
+]

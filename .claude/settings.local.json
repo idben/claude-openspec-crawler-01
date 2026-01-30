@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(openspec list:*)",
+      "Bash(openspec validate:*)",
+      "Skill(agent-browser)",
+      "Bash(openspec archive add-sushiro-menu-scraper:*)",
+      "Bash(openspec archive update-image-filenames:*)"
+    ]
+  }
+}

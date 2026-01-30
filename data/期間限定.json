@@ -1,0 +1,80 @@
+[
+  {
+    "name": "厚切中腹",
+    "price": "70元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/c783b8ec-f898-488c-ac9c-19546d835e0d.png",
+    "localImagePath": "images/c783b8ec-f898-488c-ac9c-19546d835e0d.png"
+  },
+  {
+    "name": "黃尾鰤",
+    "price": "90元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/ed28aac1-1ecc-4289-9497-5963611410ee.png",
+    "localImagePath": "images/ed28aac1-1ecc-4289-9497-5963611410ee.png"
+  },
+  {
+    "name": "番茄鮮蝦生菜包",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/e705b1e2-3071-4a94-bbc7-7e227ad59f97.png",
+    "localImagePath": "images/e705b1e2-3071-4a94-bbc7-7e227ad59f97.png"
+  },
+  {
+    "name": "蕃茄鮭魚生菜包",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/978bac35-b80b-413b-9cae-cf34dc9a5535.png",
+    "localImagePath": "images/978bac35-b80b-413b-9cae-cf34dc9a5535.png"
+  },
+  {
+    "name": "炙烤鮭魚",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/139b9192-2dd7-4bf5-b6b9-768bd0d5cb36.png",
+    "localImagePath": "images/139b9192-2dd7-4bf5-b6b9-768bd0d5cb36.png"
+  },
+  {
+    "name": "小鮮蝦天婦羅",
+    "price": "50元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/76d961ff-476c-4e9a-8ec7-e2f3508aaa9c.png",
+    "localImagePath": "images/76d961ff-476c-4e9a-8ec7-e2f3508aaa9c.png"
+  },
+  {
+    "name": "鹿兒島縣產丁香魚",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/036b0a59-df09-45e1-8c51-196dd48e5589.png",
+    "localImagePath": "images/036b0a59-df09-45e1-8c51-196dd48e5589.png"
+  },
+  {
+    "name": "北海道產炭燒水章魚",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/064dd4df-2908-4c9c-8657-2c4c52ed3d77.png",
+    "localImagePath": "images/064dd4df-2908-4c9c-8657-2c4c52ed3d77.png"
+  },
+  {
+    "name": "沢庵鮪鮭卷",
+    "price": "70元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/de2c1072-bf11-4b93-b62b-bf99e9abeea4.png",
+    "localImagePath": "images/de2c1072-bf11-4b93-b62b-bf99e9abeea4.png"
+  },
+  {
+    "name": "鳥取縣產峨螺貝",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/fa585d7f-cdb3-4b3e-a02f-15de37313ff8.png",
+    "localImagePath": "images/fa585d7f-cdb3-4b3e-a02f-15de37313ff8.png"
+  },
+  {
+    "name": "海蘊秋葵味噌湯",
+    "price": "60元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/f5f82fb2-a16d-462d-a2d8-17d70c2de552.png",
+    "localImagePath": "images/f5f82fb2-a16d-462d-a2d8-17d70c2de552.png"
+  },
+  {
+    "name": "蘋果香草布蕾冰糕",
+    "price": "80元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/1bb9177e-2f1f-499f-a032-948349af5892.png",
+    "localImagePath": "images/1bb9177e-2f1f-499f-a032-948349af5892.png"
+  },
+  {
+    "name": "咖啡聖代",
+    "price": "120元",
+    "imageUrl": "https://www.sushiro.com.tw/Upload/Dish/4ab65ddb-f89f-470d-bfa4-8ee36afe5324.png",
+    "localImagePath": "images/4ab65ddb-f89f-470d-bfa4-8ee36afe5324.png"
+  }
+]
